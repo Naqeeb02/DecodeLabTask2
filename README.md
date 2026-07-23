@@ -101,3 +101,6 @@ Why macro-averaged metrics: since all three classes are equally represented (50 
 📄 License
 
 This project is open source and available for educational use.
+scikit-learn
+numpy
+matplotlib
